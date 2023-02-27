@@ -46,13 +46,16 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl63
-	{text-align:center;}
-.xl64
-	{font-size:12.0pt;}
 .xl65
-	{font-size:14.0pt;}
+	{text-align:center;}
 .xl66
+	{font-size:14.0pt;
+	text-align:center;}
+.xl67
+	{font-size:12.0pt;}
+.xl68
+	{font-size:14.0pt;}
+.xl69
 	{font-size:16.0pt;
 	text-align:center;}
 -->
@@ -63,8 +66,8 @@ td
 
 
 
-  | Specification per BOM |   |   |   |   |  
--- | -- | -- | -- | -- | -- | --
+  | Specification per BOM |   | Total | Unit embodied energy |  
+-- | -- | -- | -- | -- | --
 Consumables | Length (m) | Width (m) | Thickness (m) | Volume (m^-3) | Weight (kg) | Qty | Volume(m^-3) | Weight (kg) | MJ/m^3 | MJ/kg | Total embodied energy MJ
 Acrylic sheet | 0.3 | 0.35 | 0.04 | 0.0004 | 5.04 | 1 | - | 5.04 | - | 117 | 589.68
 Foam sheet | 0.3 | 0.3 | 0.01 | 0.0009 | 0.558 | 2 | - | 0.116 | - | 85 | 9.486
